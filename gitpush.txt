@@ -1,0 +1,84 @@
+=======================================
+📘 HOW TO PUSH AN EXISTING FILE TO GITHUB
+=======================================
+
+🧾 Example:
+- File name: apple.txt
+- File location: D:\myproject\apple.txt
+- GitHub Repo: https://github.com/zishaandude/git-demo.git
+
+---------------------------
+🔧 STEP-BY-STEP INSTRUCTIONS
+---------------------------
+
+👉 Step 1: Open Terminal or Git Bash
+
+On Windows: Use Git Bash or Command Prompt  
+On Mac/Linux: Use Terminal
+
+👉 Step 2: Navigate to your project folder
+
+Type this command (adjust the path to your file):
+
+    cd D:\myproject
+
+👉 Step 3: Initialize a Git repository (if not already)
+
+This sets up Git in your local folder:
+
+    git init
+
+👉 Step 4: Connect your GitHub repo (add remote)
+
+This links your local project to GitHub:
+
+    git remote add origin https://github.com/zishaandude/git-demo.git
+
+(If you already added it and see an error, fix it with:)
+
+    git remote set-url origin https://github.com/zishaandude/git-demo.git
+
+👉 Step 5: Add the file to staging
+
+This prepares your file to be committed:
+
+    git add apple.txt
+
+(Use `git add .` to add all files in the folder)
+
+👉 Step 6: Commit the change
+
+This records your change locally:
+
+    git commit -m "Add apple.txt"
+
+👉 Step 7: Push to GitHub
+
+If your branch is `master`, use:
+
+    git push -u origin master
+
+If it's `main`, use:
+
+    git push -u origin main
+
+(To check your branch, use: `git branch`)
+
+---------------------------
+✅ DONE!
+---------------------------
+
+Your file is now uploaded to your GitHub repository:
+👉 https://github.com/zishaandude/git-demo
+
+---------------------------
+🧠 QUICK COMMAND SUMMARY
+---------------------------
+
+cd D:\myproject                → Go to project folder
+git init                       → Initialize Git
+git remote add origin <url>   → Connect to GitHub repo
+git add apple.txt              → Stage file
+git commit -m "message"       → Commit change
+git push -u origin master     → Push to GitHub
+
