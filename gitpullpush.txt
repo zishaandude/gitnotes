@@ -1,0 +1,60 @@
+===============================================
+🔃 GET FILE FROM GITHUB → MODIFY → PUSH BACK
+===============================================
+
+👉 Step 1: Go to your project folder
+
+If your repo is already cloned:
+
+    cd D:\myproject
+
+If you don’t have it yet, **clone it**:
+
+    git clone https://github.com/zishaandude/git-demo.git
+    cd git-demo
+
+👉 Step 2: Make sure your local copy is up-to-date
+
+This pulls the latest changes from GitHub:
+
+    git pull origin master
+
+(Or use `main` if that’s your branch)
+
+👉 Step 3: Open and modify mango.txt
+
+Use any editor like Notepad, VS Code, etc.  
+Make your changes and **save the file.**
+
+👉 Step 4: Add the updated file
+
+    git add mango.txt
+
+👉 Step 5: Commit your changes
+
+    git commit -m "Update mango.txt with changes"
+
+👉 Step 6: Push the changes to GitHub
+
+    git push origin master
+
+(Use `main` instead of `master` if needed)
+
+------------------------------------
+✅ Now your changes are live on GitHub!
+------------------------------------
+
+
+
+
+# If not already cloned
+git clone https://github.com/zishaandude/git-demo.git
+cd git-demo
+
+# Keep your local copy updated
+git pull origin master
+
+# After modifying the file
+git add mango.txt
+git commit -m "Update mango.txt"
+git push origin master
